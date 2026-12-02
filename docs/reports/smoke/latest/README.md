@@ -1,8 +1,8 @@
-# Smoke test · 2026-12-01 16:02 (Asia/Dhaka)
+# Smoke test · 2026-12-02 22:55 (Asia/Dhaka)
 
-> **বাংলায়:** সব পাতা ঠিকমতো খুলেছে (708টা পাতা, ফোন আর কম্পিউটারে)। কোনো সমস্যা নেই।
+> **বাংলায়:** সব পাতা ঠিকমতো খুলেছে (710টা পাতা, ফোন আর কম্পিউটারে)। কোনো সমস্যা নেই।
 
-Site: https://extas.com.bd · commit `5bf53e7b2efd` · nightly · result **PASS** (708 page views, 0 failed)
+Site: https://extas.com.bd · commit `5bf53e7b2efd` · nightly · result **PASS** (710 page views, 0 failed)
 
 | Page | Screen | Answer | Landed on | Result | Screenshot |
 |---|---|:-:|---|---|---|
@@ -356,7 +356,8 @@ Site: https://extas.com.bd · commit `5bf53e7b2efd` · nightly · result **PASS*
 | `/admin/website/policies` | phone | 200 | `/admin/website/policies` | ok | — |
 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | phone | 200 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | phone | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
-| `/admin/reports/health/history/01a22a67-bc21-7ed2-ac66-14e37a469c5e` | phone | 200 | `/admin/reports/health/history/01a22a67-bc21-7ed2-ac66-14e37a469c5e` | ok | — |
+| `/admin/reports/health/problems/01a1ddab-b994-7421-83ae-d8d14dfe8d03` | phone | 200 | `/admin/reports/health/problems/01a1ddab-b994-7421-83ae-d8d14dfe8d03` | ok | — |
+| `/admin/reports/health/history/01a2311b-7189-7fe0-9ae4-0c6083d220c1` | phone | 200 | `/admin/reports/health/history/01a2311b-7189-7fe0-9ae4-0c6083d220c1` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252?tab=wallet` | phone | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
 | `/admin/combos?tab=report` | phone | 200 | `/admin/combos` | ok | — |
 | `/admin?home=1&design=B` | phone | 200 | `/admin` | ok | [picture](admin-home-1-design-B-phone.jpg) |
@@ -710,7 +711,8 @@ Site: https://extas.com.bd · commit `5bf53e7b2efd` · nightly · result **PASS*
 | `/admin/website/policies` | desktop | 200 | `/admin/website/policies` | ok | — |
 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | desktop | 200 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | desktop | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
-| `/admin/reports/health/history/01a22a67-bc21-7ed2-ac66-14e37a469c5e` | desktop | 200 | `/admin/reports/health/history/01a22a67-bc21-7ed2-ac66-14e37a469c5e` | ok | — |
+| `/admin/reports/health/problems/01a19735-6496-70c1-9ccd-6741cd32073a` | desktop | 200 | `/admin/reports/health/problems/01a19735-6496-70c1-9ccd-6741cd32073a` | ok | — |
+| `/admin/reports/health/history/01a2311b-7189-7fe0-9ae4-0c6083d220c1` | desktop | 200 | `/admin/reports/health/history/01a2311b-7189-7fe0-9ae4-0c6083d220c1` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252?tab=wallet` | desktop | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
 | `/admin/combos?tab=report` | desktop | 200 | `/admin/combos` | ok | — |
 | `/admin?home=1&design=B` | desktop | 200 | `/admin` | ok | [picture](admin-home-1-design-B-desktop.jpg) |
