@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-02 22:55 (Asia/Dhaka)",
+  "at": "2026-12-04 03:03 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
   "rolledBack": false,
   "ok": true,
-  "pages": 710,
+  "pages": 708,
   "failed": 0,
   "problems": [],
   "database": {
