@@ -1,13 +1,15 @@
 {
-  "at": "2026-12-12 17:18 (Asia/Dhaka)",
+  "at": "2026-12-13 15:12 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
   "rolledBack": false,
-  "ok": true,
+  "ok": false,
   "pages": 708,
   "failed": 0,
-  "problems": [],
+  "problems": [
+    "check (PR 634): Products › All products draws in the Lumen look (summary tiles) and follows dark mode (CN-036): page.goto: Timeout 30000ms exceeded."
+  ],
   "database": {
     "appendOnly": "ok: 44 tables append-only",
     "appRole": "extas_app"
