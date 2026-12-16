@@ -1,16 +1,13 @@
 {
-  "at": "2026-12-15 21:32 (Asia/Dhaka)",
+  "at": "2026-12-16 15:33 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
   "rolledBack": false,
-  "ok": false,
+  "ok": true,
   "pages": 708,
-  "failed": 1,
-  "problems": [
-    "/admin/settings/shimmer: request failed: /admin/settings/messages (net::ERR_CONNECTION_CLOSED) (desktop)",
-    "/admin/settings/shimmer: console error: Failed to load resource: net::ERR_CONNECTION_CLOSED (/admin/settings/messages?_rsc=7LW8SOYoVQFAGOts) (desktop)"
-  ],
+  "failed": 0,
+  "problems": [],
   "database": {
     "appendOnly": "ok: 44 tables append-only",
     "appRole": "extas_app"
