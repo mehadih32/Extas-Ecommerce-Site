@@ -1,13 +1,15 @@
 {
-  "at": "2026-12-16 15:33 (Asia/Dhaka)",
+  "at": "2026-12-17 07:51 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
   "rolledBack": false,
-  "ok": true,
+  "ok": false,
   "pages": 708,
   "failed": 0,
-  "problems": [],
+  "problems": [
+    "check (PR 221): the SEO page shows the AI drafts card (off until the owner turns AI on): page.goto: Timeout 30000ms exceeded."
+  ],
   "database": {
     "appendOnly": "ok: 44 tables append-only",
     "appRole": "extas_app"
