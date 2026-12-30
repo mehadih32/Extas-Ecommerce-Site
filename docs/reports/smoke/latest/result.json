@@ -1,13 +1,15 @@
 {
-  "at": "2026-12-29 09:49 (Asia/Dhaka)",
+  "at": "2026-12-30 08:00 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
   "rolledBack": false,
-  "ok": true,
+  "ok": false,
   "pages": 708,
   "failed": 0,
-  "problems": [],
+  "problems": [
+    "check (PR 657): Products design C (Command view): the flow strip draws, read-only (CN-025, CN-044): page.goto: Timeout 30000ms exceeded."
+  ],
   "database": {
     "appendOnly": "ok: 44 tables append-only",
     "appRole": "extas_app"
