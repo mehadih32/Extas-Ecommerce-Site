@@ -1,4 +1,4 @@
-# Smoke test · 2026-12-30 08:00 (Asia/Dhaka)
+# Smoke test · 2026-12-31 07:48 (Asia/Dhaka)
 
 > **বাংলায়:** 0টা পাতায় সমস্যা পাওয়া গেছে। ঠিক করার কাজ সবার আগে হচ্ছে।
 
@@ -356,7 +356,7 @@ Site: https://extas.com.bd · commit `5bf53e7b2efd` · nightly · result **FAIL*
 | `/admin/website/policies` | phone | 200 | `/admin/website/policies` | ok | — |
 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | phone | 200 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | phone | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
-| `/admin/reports/health/history/01a2bff7-a967-7f11-930c-6dc7298e2dcd` | phone | 200 | `/admin/reports/health/history/01a2bff7-a967-7f11-930c-6dc7298e2dcd` | ok | — |
+| `/admin/reports/health/history/01a2c4ba-8e84-79f0-b39a-bdb2a722c420` | phone | 200 | `/admin/reports/health/history/01a2c4ba-8e84-79f0-b39a-bdb2a722c420` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252?tab=wallet` | phone | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
 | `/admin/combos?tab=report` | phone | 200 | `/admin/combos` | ok | — |
 | `/admin?home=1&design=B` | phone | 200 | `/admin` | ok | [picture](admin-home-1-design-B-phone.jpg) |
@@ -710,13 +710,13 @@ Site: https://extas.com.bd · commit `5bf53e7b2efd` · nightly · result **FAIL*
 | `/admin/website/policies` | desktop | 200 | `/admin/website/policies` | ok | — |
 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | desktop | 200 | `/admin/orders/5872d023-9f52-5a19-ab39-f1319423c57d` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | desktop | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
-| `/admin/reports/health/history/01a2bff7-a967-7f11-930c-6dc7298e2dcd` | desktop | 200 | `/admin/reports/health/history/01a2bff7-a967-7f11-930c-6dc7298e2dcd` | ok | — |
+| `/admin/reports/health/history/01a2c4ba-8e84-79f0-b39a-bdb2a722c420` | desktop | 200 | `/admin/reports/health/history/01a2c4ba-8e84-79f0-b39a-bdb2a722c420` | ok | — |
 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252?tab=wallet` | desktop | 200 | `/admin/customers/c6c35173-6283-5176-ae56-0d8eaa87f252` | ok | — |
 | `/admin/combos?tab=report` | desktop | 200 | `/admin/combos` | ok | — |
 | `/admin?home=1&design=B` | desktop | 200 | `/admin` | ok | [picture](admin-home-1-design-B-desktop.jpg) |
 
 Other problems:
 
-- check (PR 657): Products design C (Command view): the flow strip draws, read-only (CN-025, CN-044): page.goto: Timeout 30000ms exceeded.
+- check (PR 222): the SEO page shows which data for search engines the pages carry: page.goto: Timeout 30000ms exceeded.
 
 Database (PR 139): ok: 44 tables append-only; the app connects as extas_app.

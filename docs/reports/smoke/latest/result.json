@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30 08:00 (Asia/Dhaka)",
+  "at": "2026-12-31 07:48 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
@@ -8,7 +8,7 @@
   "pages": 708,
   "failed": 0,
   "problems": [
-    "check (PR 657): Products design C (Command view): the flow strip draws, read-only (CN-025, CN-044): page.goto: Timeout 30000ms exceeded."
+    "check (PR 222): the SEO page shows which data for search engines the pages carry: page.goto: Timeout 30000ms exceeded."
   ],
   "database": {
     "appendOnly": "ok: 44 tables append-only",
