@@ -1,15 +1,13 @@
 {
-  "at": "2026-12-31 07:48 (Asia/Dhaka)",
+  "at": "2027-01-01 07:58 (Asia/Dhaka)",
   "base": "https://extas.com.bd",
   "sha": "5bf53e7b2efd",
   "kind": "nightly",
   "rolledBack": false,
-  "ok": false,
+  "ok": true,
   "pages": 708,
   "failed": 0,
-  "problems": [
-    "check (PR 222): the SEO page shows which data for search engines the pages carry: page.goto: Timeout 30000ms exceeded."
-  ],
+  "problems": [],
   "database": {
     "appendOnly": "ok: 44 tables append-only",
     "appRole": "extas_app"
